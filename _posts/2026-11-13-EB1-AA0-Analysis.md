@@ -8,7 +8,7 @@ tags:
   - DIY
 ---
 
-## Case1: APR162019_01B2203
+## Case 1: APR162019_01B2203
 ### 1. Case background and overall outcome
 The petitioner was a research scientist specializing in natural language processing and speech communication.
 
@@ -20,9 +20,7 @@ His academic and professional background included:
 - Participation in international conferences.
 - Peer-review activities for professional journals.
 
-The Nebraska Service Center initially denied the EB-1A petition because the petitioner satisfied only two of the ten regulatory criteria, whereas at least three were required.
-
-The two criteria accepted by the Director were:
+Two criteria was accepted by the Service Center:
 1. Participation as a judge of the work of others.
 2. Authorship of scholarly articles.
 
@@ -101,7 +99,7 @@ Another expert described the petitioner's work as having gained considerable tra
 
 **Why AAO found the letters insufficient：**
 
-## 5.1. The letters described research activities rather than demonstrating field-wide impact.
+#### 5.1. The letters described research activities rather than demonstrating field-wide impact.
 
 Many letters discussed:
 - What the petitioner researched.
@@ -111,19 +109,19 @@ Many letters discussed:
 
 However, they did not adequately explain how his work had already influenced the field at a major level.
 
-### 5.2. The letters relied on general praise.
+#### 5.2. The letters relied on general praise.
 
 The AAO emphasized that letters using strong descriptive language without specific supporting evidence have limited probative value.
 
 It cited USCIS policy guidance stating that letters lacking specifics and relying on hyperbolic language do not establish major significance.
 
-### 5.3. The letters did not establish widespread acceptance or authoritative influence.
+#### 5.3. The letters did not establish widespread acceptance or authoritative influence.
 
 The AAO acknowledged that some researchers had cited and relied on the petitioner's research.
 
 Nevertheless, the letters did not establish that his work had become authoritative or significantly changed research practices across the field.
 
-### 5.4. The letters did not adequately explain the actual consequences of his contributions.
+#### 5.4. The letters did not adequately explain the actual consequences of his contributions.
 
 The AAO wanted evidence showing how his research had already advanced the field, rather than simply expert opinions that he was an outstanding researcher.
 
@@ -165,3 +163,52 @@ But the evidence did not establish:
 - A substantial advancement in the field attributable to his contributions.
 
 The AAO also emphasized that recommendation letters repeating regulatory language without explaining how the petitioner's contributions had already significantly influenced the field were insufficient.
+
+## Case 2: APR222026_02B2203
+
+### 1. Case background and outcome
+
+The petitioner was a neuroscience researcher who received a Ph.D. in Biological Sciences in 2017. He worked as a postdoctoral fellow and subsequently as a staff research associate in a neuroscience department.
+
+His research focused on:
+- Neuroimmunology.
+- Neurodegeneration.
+- Multiple sclerosis (MS).
+- Biological mechanisms underlying MS progression.
+- Alzheimer's disease research.
+
+The petitioner submitted evidence of publications, citations, a U.S. patent, and more than 15 expert recommendation letters from academic and pharmaceutical industry researchers.
+
+Two two criteria was accepted: 
+- Participation as a judge of the work of others.
+- Authorship of scholarly articles.
+
+Denied for **Original contributions of major significance**.
+
+### 2. What USCIS considers evidence of major significance
+
+The AAO reiterated that original contributions may qualify when they:
+- Have been widely implemented throughout the field.
+- Have remarkably impacted or influenced the field.
+- Have otherwise risen to a level of major significance.
+
+The decision specifically identified four categories of relevant evidence:
+1. Published materials discussing the significance of the petitioner's original work.
+2. Testimonials, letters, and affidavits discussing the original work.
+3. Documentation showing that the work was cited at a level indicative of major significance.
+4. Patents, licenses, or evidence of commercial use deriving from the petitioner's work.
+   
+These four categories are particularly useful when organizing scientific research evidence.
+
+### 3. Evidence submitted by the petitioner
+
+1. Scholarly publications: The petitioner provided copies of his scientific articles and identified four major research contributions
+2. Citation history: The petitioner provided Google Scholar records and copies of publications citing his research. He argued that his research had been recognized and relied upon by international researchers
+3. Expert recommendation letters
+4. Additional supporting evidence: The petitioner also submitted:
+- A journal cover feature from 2023.
+- An institutional news release discussing his 2025 research.
+- An RNA sequencing dataset deposited in NCBI GEO.
+- A U.S. patent involving an animal model for Alzheimer's disease research.
+
+### 4. Why AAO rejected the citation evidence
