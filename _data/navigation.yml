@@ -5,6 +5,9 @@ main:
     
   - title: "Publications"
     url: /publications/ 
+    
+  - title: "Portfolio"
+    url: /portfolio/
 
   - title: "Blog"
     url: /posts/
@@ -15,6 +18,5 @@ main:
   - title: "CV"
     url: /files/Jing Liu-CV.pdf
     
-  - title: "Honors & Service"
-    url: /honor/
+
 
