@@ -210,6 +210,9 @@ collections:
   talks:
     output: true
     permalink: /:collection/:path/
+  study_notes:
+    output: true
+    permalink: /study-notes/:path/
 
 
 # Defaults
