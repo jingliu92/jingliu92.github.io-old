@@ -1,0 +1,24 @@
+---
+layout: archive
+title: "Study Notes"
+permalink: /study-notes/
+author_profile: true
+---
+
+{% include base_path %}
+
+<ul class="taxonomy-archive-list">
+  {% assign notes = site.study_notes | sort: "date" | reverse %}
+  {% for note in notes %}
+    <li class="taxonomy-archive-item">
+      <time datetime="{{ note.date | date_to_xmlschema }}">
+        {{ note.date | date: "%Y-%m-%d" }}
+      </time>
+
+      <a class="taxonomy-archive-title"
+         href="{{ note.url | relative_url }}">
+        {{ note.title }}
+      </a>
+    </li>
+  {% endfor %}
+</ul>
