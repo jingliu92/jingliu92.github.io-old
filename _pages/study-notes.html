@@ -9,26 +9,12 @@ machine learning and artificial intelligence. These notes cover
 key concepts, algorithms, theoretical foundations, and practical
 implementations, organized by course and topic.
 
-## **ML4T**
+{% assign courses = site.study_notes | group_by: "course" | sort: "name" %}
 
-- Week 10 · [Reinforcement Learning](/study-notes/ML4T/Week-10/)
+{% for course in courses %}
+## {{ course.name }}
 
-
-
-{% include base_path %}
-
-<ul class="taxonomy-archive-list">
-  {% assign notes = site.study_notes | sort: "date" | reverse %}
-  {% for note in notes %}
-    <li class="taxonomy-archive-item">
-      <time datetime="{{ note.date | date_to_xmlschema }}">
-        {{ note.date | date: "%Y-%m-%d" }}
-      </time>
-
-      <a class="taxonomy-archive-title"
-         href="{{ note.url | relative_url }}">
-        {{ note.title }}
-      </a>
-    </li>
-  {% endfor %}
-</ul>
+{% assign notes = course.items | sort: "date" %}
+{% for note in notes %}
+- {{ note.title | remove_first: "ML4T - " | remove_first: "CS6601 - " | remove_first: "ML4T – " | remove_first: "CS6601 – " | markdownify | remove: '<p>' | remove: '</p>' }} · [Read notes]({{ note.url | relative_url }})
+{% endfor %}
