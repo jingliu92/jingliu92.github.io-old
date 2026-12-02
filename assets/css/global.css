@@ -150,3 +150,33 @@ div.lazy {
         transition: none;
     }
 }
+
+
+/* Academic Homepage Layout */
+
+.academic-homepage {
+    display: grid;
+    grid-template-columns: minmax(220px, 28%) minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.homepage-sidebar {
+    min-width: 0;
+}
+
+.homepage-main {
+    min-width: 0;
+}
+
+@media screen and (max-width: 768px) {
+    .academic-homepage {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        margin-top: 20px;
+    }
+}
+
