@@ -14,8 +14,11 @@ layout: default
   {% endunless %}
 {% endif %}
 
-<div id="main" role="main" class="{% if page.collection == 'posts' %}has-post-toc{% endif %}">
-  {% include sidebar.html %}
+<div id="main" role="main" class="{% if page.collection == 'posts' %}has-post-toc{% elsif page.url == '/study-notes/' %}study-notes-layout{% endif %}">
+
+  {% unless page.url == "/study-notes/" %}
+    {% include sidebar.html %}
+  {% endunless %}
 
   {% if page.collection == "posts" %}
     {% include toc.html title="Content" icon="list" %}
