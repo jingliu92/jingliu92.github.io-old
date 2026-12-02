@@ -1,9 +1,8 @@
 ---
 title: "ML4T - Week 10: Reinforcement Learning"
 date: 2026-11-02
-permalink: /study-notes/ML4T/Week-10/
-categories:
-  - ML4T
+course: ML4T
+week: "Week 10"
 tags:
   - Reinforcement Learning
   - Q-Learning
