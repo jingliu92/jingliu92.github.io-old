@@ -1,0 +1,88 @@
+---
+layout: default
+permalink: /
+title: "Jing's Homepage"
+---
+
+<div class="homepage-shell">
+  <aside class="homepage-sidebar">
+    {% include homepage-profile-card.html %}
+  </aside>
+
+  <main class="homepage-main">
+    <section class="homepage-card">
+      <h1>About Me</h1>
+      <p>
+        I'm a Bioinformatics Research Scientist at Molecular Epidemiology Inc., a division of IEH Laboratories and Consulting Group, in Seattle, Washington. I earned my Ph.D. in Animal Science (Microbiology and Bioinformatics) from Oklahoma State University. My work integrates wet-lab research, next-generation sequencing, and computational biology to develop microbiome-based alternatives to antibiotics in poultry production and improve the detection and genomic analysis of foodborne pathogens.
+      </p>
+      <p>
+        My research interests include poultry gut microbiome, host–microbiome interactions, metagenomics, microbial genomics, and bioinformatics pipeline development.
+      </p>
+    </section>
+
+    <section class="homepage-card">
+      <h2>Education</h2>
+      <div class="homepage-entry">
+        <div class="homepage-entry-main"><strong>Oklahoma State University</strong><span>Ph.D. in Animal Science (Microbiology, Bioinformatics)</span></div>
+        <time>2019–2024</time>
+      </div>
+      <div class="homepage-entry">
+        <div class="homepage-entry-main"><strong>Nanjing Agricultural University</strong><span>M.S. in Animal Science (Microbiology)</span></div>
+        <time>2014–2017</time>
+      </div>
+      <div class="homepage-entry">
+        <div class="homepage-entry-main"><strong>Yangzhou University</strong><span>B.S. in Animal Science</span></div>
+        <time>2010–2014</time>
+      </div>
+    </section>
+
+    <section class="homepage-card">
+      <h2>Experience</h2>
+      <div class="homepage-entry">
+        <div class="homepage-entry-main"><strong>Molecular Epidemiology Inc. (IEH Laboratories)</strong><span>Postdoctoral Research Scientist · Bioinformatics and microbial genomics</span></div>
+      </div>
+      <div class="homepage-entry">
+        <div class="homepage-entry-main"><strong>USDA Agricultural Research Service</strong><span>Postdoctoral research · Microbiome and poultry research</span></div>
+      </div>
+    </section>
+
+    {% if site.data.homepage.honors and site.data.homepage.honors.size > 0 %}
+    <section class="homepage-card">
+      <h2>Honors &amp; Awards</h2>
+      {% for honor in site.data.homepage.honors %}
+        <div class="homepage-entry">
+          <div class="homepage-entry-main"><strong>{{ honor.title }}</strong>{% if honor.organization %}<span>{{ honor.organization }}</span>{% endif %}</div>
+          {% if honor.date %}<time>{{ honor.date }}</time>{% endif %}
+        </div>
+      {% endfor %}
+    </section>
+    {% endif %}
+
+    <section class="homepage-card">
+      <h2>News</h2>
+      <ul class="homepage-news-list">
+        <li><span class="homepage-news-date">2026</span><span>Guest Editor for the MDPI <em>Animals</em> Special Issue on Avian Gut Microbiome.</span></li>
+        <li><span class="homepage-news-date">2026</span><span>Expanded the Germany <em>E. coli</em> genome collection to 428 isolates for genomic surveillance and subtype analysis.</span></li>
+      </ul>
+    </section>
+
+    <section class="homepage-card">
+      <div class="homepage-card-heading">
+        <h2>Selected Publications</h2>
+        <a href="{{ '/publications/' | relative_url }}">View all publications →</a>
+      </div>
+      {% assign selected_publications = site.publications | where: "selected", true | sort: "date" | reverse %}
+      {% if selected_publications.size > 0 %}
+        {% for item in selected_publications limit:5 %}
+          <div class="homepage-publication">
+            <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+            {% if item.venue %}<div class="homepage-publication-venue">{{ item.venue }}{% if item.date %}, {{ item.date | date: "%Y" }}{% endif %}</div>{% endif %}
+            {% if item.excerpt %}<p>{{ item.excerpt }}</p>{% endif %}
+          </div>
+        {% endfor %}
+      {% else %}
+        <p class="homepage-muted">Selected publications will appear here. Please mark the publications you want to feature with <code>selected: true</code> in their front matter.</p>
+      {% endif %}
+    </section>
+  </main>
+</div>
