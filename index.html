@@ -46,11 +46,23 @@ title: "Jing's Homepage"
       </div>
     </section>
 
+    {% if site.data.homepage.honors and site.data.homepage.honors.size > 0 %}
+    <section class="homepage-card">
+      <h2>Honors &amp; Awards</h2>
+      {% for honor in site.data.homepage.honors %}
+        <div class="homepage-entry">
+          <div class="homepage-entry-main"><strong>{{ honor.title }}</strong>{% if honor.organization %}<span>{{ honor.organization }}</span>{% endif %}</div>
+          {% if honor.date %}<time>{{ honor.date }}</time>{% endif %}
+        </div>
+      {% endfor %}
+    </section>
+    {% endif %}
+
     <section class="homepage-card">
       <h2>News</h2>
       <ul class="homepage-news-list">
         <li><span class="homepage-news-date">2026</span><span>Guest Editor for the MDPI <em>Animals</em> Special Issue on Avian Gut Microbiome.</span></li>
-        <li><span class="homepage-news-date">Research</span><span>Continuing research in poultry gut microbiome, microbial genomics, and foodborne pathogen surveillance.</span></li>
+        <li><span class="homepage-news-date">2026</span><span>Expanded the Germany <em>E. coli</em> genome collection to 428 isolates for genomic surveillance and subtype analysis.</span></li>
       </ul>
     </section>
 
