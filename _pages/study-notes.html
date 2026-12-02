@@ -1,20 +1,21 @@
 ---
-layout: archive
 title: "Study Notes"
 permalink: /study-notes/
-author_profile: true
+layout: archive
+author_profile: false
 ---
-A collection of study notes from my Georgia Teach Master and Stanford online coursework in
-machine learning and artificial intelligence. These notes cover
-key concepts, algorithms, theoretical foundations, and practical
-implementations, organized by course and topic.
+
+A collection of study notes from my Georgia Tech Master's and Stanford online coursework in machine learning and artificial intelligence. These notes cover key concepts, algorithms, theoretical foundations, and practical implementations, organized by course and topic.
 
 {% assign courses = site.study_notes | group_by: "course" | sort: "name" %}
 
 {% for course in courses %}
 ## {{ course.name }}
 
-{% assign notes = course.items | sort: "date" %}
+{% assign notes = course.items | sort: "date" | reverse %}
+
 {% for note in notes %}
-- {{ note.title | remove_first: "ML4T - " | remove_first: "CS6601 - " | remove_first: "ML4T – " | remove_first: "CS6601 – " | markdownify | remove: '<p>' | remove: '</p>' }} · [Read notes]({{ note.url | relative_url }})
+- {{ note.title }} · [Read notes]({{ note.url | relative_url }})
+{% endfor %}
+
 {% endfor %}
