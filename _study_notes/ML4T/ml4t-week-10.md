@@ -1,5 +1,5 @@
 ---
-title: "ML4T - Week 10: Reinforcement Learning"
+title: "Reinforcement Learning"
 date: 2026-11-02
 course: ML4T
 week: "Week 10"
