@@ -260,22 +260,28 @@
 }
 
 
-/* Study Notes: full-width layout with balanced margins */
+
+/* ==========================================================
+   Study Notes: centered content with balanced side margins
+   ========================================================== */
+
 #main.study-notes-layout {
+  display: block !important;
+  width: calc(100% - 64px) !important;
   max-width: 1200px !important;
-  width: calc(100% - 80px) !important;
   margin: 2em auto 0 !important;
   padding: 0 !important;
-  box-sizing: border-box;
+  box-sizing: border-box !important;
 }
 
 #main.study-notes-layout > article.page {
+  display: block !important;
   float: none !important;
   width: 100% !important;
   max-width: none !important;
   margin: 0 !important;
   padding: 0 !important;
-  box-sizing: border-box;
+  box-sizing: border-box !important;
 }
 
 @media (max-width: 768px) {
