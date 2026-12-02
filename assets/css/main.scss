@@ -290,3 +290,13 @@
   }
 }
 
+/* Highlight the active navigation section */
+.greedy-nav .visible-links a.active {
+  color: #0072B5 !important;
+  font-weight: 700;
+}
+
+.greedy-nav .visible-links a.active::before {
+  background-color: #0072B5 !important;
+  width: 100%;
+}
