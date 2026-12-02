@@ -5,17 +5,53 @@
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
         <button><div class="navicon"></div></button>
+
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
+          {% assign home_active = false %}
+          {% if page.url == "/" %}
+            {% assign home_active = true %}
+          {% endif %}
+
+          <li class="masthead__menu-item masthead__menu-item--lg">
+            <a href="{{ base_path }}/"
+               class="{% if home_active %}active{% endif %}">
+              {{ site.title }}
+            </a>
+          </li>
+
           {% for link in site.data.navigation.main %}
+
+            {% assign domain = base_path %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+
+            {% assign is_active = false %}
+
+            {% if link.url contains 'http' %}
+              {% assign is_active = false %}
+            {% elsif page.url contains link.url %}
+              {% assign is_active = true %}
+            {% endif %}
+
+            {% if link.url == '/posts/' and page.collection == 'posts' %}
+              {% assign is_active = true %}
+            {% endif %}
+
+            {% if link.url == '/study-notes/' and page.collection == 'study_notes' %}
+              {% assign is_active = true %}
+            {% endif %}
+
+            <li class="masthead__menu-item">
+              <a href="{{ domain }}{{ link.url }}"
+                 class="{% if is_active %}active{% endif %}">
+                {{ link.title }}
+              </a>
+            </li>
+
           {% endfor %}
         </ul>
+
         <ul class="hidden-links hidden"></ul>
       </nav>
     </div>
