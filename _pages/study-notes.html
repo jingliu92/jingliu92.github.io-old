@@ -1,7 +1,7 @@
 ---
 title: "Study Notes"
 permalink: /study-notes/
-layout: archive
+layout: single
 author_profile: false
 ---
 
@@ -12,13 +12,14 @@ A collection of study notes from my Georgia Tech Master's and Stanford online co
 {% for course in courses %}
 <h2>{{ course.name }}</h2>
 
-<ul>
-  {% assign notes = course.items | sort: "date" | reverse %}
-  {% for note in notes %}
-  <li>
-    {{ note.title }} ·
-    <a href="{{ note.url | relative_url }}">Read notes</a>
-  </li>
-  {% endfor %}
-</ul>
+{% assign notes = course.items | sort: "date" %}
+
+{% for note in notes %}
+<p>
+  <a href="{{ note.url | relative_url }}" style="color: inherit; text-decoration: none;">
+    {{ note.week }} · {{ note.title }}
+  </a>
+</p>
+{% endfor %}
+
 {% endfor %}
