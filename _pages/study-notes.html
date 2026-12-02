@@ -10,12 +10,15 @@ A collection of study notes from my Georgia Tech Master's and Stanford online co
 {% assign courses = site.study_notes | group_by: "course" | sort: "name" %}
 
 {% for course in courses %}
-## {{ course.name }}
+<h2>{{ course.name }}</h2>
 
-{% assign notes = course.items | sort: "date" | reverse %}
-
-{% for note in notes %}
-- {{ note.title }} · [Read notes]({{ note.url | relative_url }})
-{% endfor %}
-
+<ul>
+  {% assign notes = course.items | sort: "date" | reverse %}
+  {% for note in notes %}
+  <li>
+    {{ note.title }} ·
+    <a href="{{ note.url | relative_url }}">Read notes</a>
+  </li>
+  {% endfor %}
+</ul>
 {% endfor %}
